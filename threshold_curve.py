@@ -2,7 +2,7 @@
 
 - 우리 지표는 '점수 상위 K%를 고른다'라서, K%를 바꾸는 것이 임계값을 옮기는 것과 같다.
 - LR과 RF를 Train으로만 fit하고, Valid에서 K를 1%씩 바꾸며 계산한다.
-- 혼동행렬 그림은 threshold.py(학생 코드)가 만든다.
+- 혼동행렬 그림은 verify/threshold.py(학생 코드)가 만든다.
 
 실행: python threshold_curve.py
 """
