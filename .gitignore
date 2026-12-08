@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+
+# 데이터: CSV와 같은 내용이라 저장소에 올리지 않음
+data/htru2/htru2.zip
+data/htru2/*.arff
