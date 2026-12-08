@@ -1,0 +1,7 @@
+rank,model,recall_at_10pct,precision_at_10pct,pulsars_caught,k,valid_pulsars,unique_scores
+1,logistic_regression,0.9187,0.8433,226,268,246,2685
+2,random_forest,0.9146,0.8396,225,268,246,77
+3,knn,0.9106,0.8358,224,268,246,6
+4,baseline_rule_ip_kurtosis,0.8984,0.8246,221,268,246,2685
+5,decision_tree,0.8618,0.791,212,268,246,2
+6,baseline_random,0.1179,0.1082,29,268,246,2685
